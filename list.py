@@ -24,23 +24,23 @@ fruits.pop(2)
 print("Pop:", fruits)                         # Pop: ['apple', 'kiwi', 'orange', 'mango', 'grapes']
 
 # Returns the index of an element
-print("Index:", fruits.index("cherry"))      # Index: 1
+print("Index:", fruits.index("cherry"))       # Index: 1
 
 # Counts how many times an element occurs
-print("Count:", fruits.count("apple"))      #
+print("Count:", fruits.count("apple"))       # Count: 1
 
 # Arranges elements in ascending order
 fruits.sort()
-print("Sort:", fruits)
+print("Sort:", fruits)                      # Sort: ['apple', 'grapes', 'kiwi', 'mango', 'orange']
 
 # Reverses the list
 fruits.reverse()
-print("Reverse:", fruits)
+print("Reverse:", fruits)                  # Reverse: ['orange', 'mango', 'kiwi', 'grapes', 'apple']
 
 # Creates a copy of the list
 new_fruits = fruits.copy()
-print("Copy:", new_fruits)
+print("Copy:", new_fruits)                # Copy: ['orange', 'mango', 'kiwi', 'grapes', 'apple']
 
 # Removes all elements
 fruits.clear()
-print("Clear:", fruits)
+print("Clear:", fruits)                  # Clear: []
