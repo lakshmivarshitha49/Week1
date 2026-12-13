@@ -1,0 +1,19 @@
+# A Simple Python Program For Variables
+
+# Creating variables
+
+name = "Varshitha"
+age = 18
+branch = "CSE"
+marks = 85.5
+
+# Printing variables
+
+print("Name:", name)
+print("Age:", age)
+print("Branch:", branch)
+print("Marks:", marks)                 # Ouptput: 
+                                          Name: Varshitha
+                                          Age: 18
+                                          Branch: CSE
+                                          Marks: 85.5
