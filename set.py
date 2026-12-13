@@ -35,22 +35,22 @@ print("Union:", a.union(b))                      # Union: {1, 2, 3, 4, 5}
 print("Intersection:", a.intersection(b))        # Intersection: {3}
 
 # 9. difference() - Elements in first set only
-print("Difference:", a.difference(b))             # 
+print("Difference:", a.difference(b))             # Difference: {1, 2}
 
 # 10. symmetric_difference()
-print("Symmetric Difference:", a.symmetric_difference(b))
+print("Symmetric Difference:", a.symmetric_difference(b))    # Symmetric Difference: {1, 2, 4, 5}
 
 # 11. issubset() - Checks subset
 x = {1, 2}
 y = {1, 2, 3, 4}
-print("Subset:", x.issubset(y))
+print("Subset:", x.issubset(y))                   # Subset: True
 
 # 12. issuperset() - Checks superset
-print("Superset:", y.issuperset(x))
+print("Superset:", y.issuperset(x))               # Superset: True
 
 # 13. isdisjoint() - Checks no common elements
-print("Disjoint:", a.isdisjoint({6, 7}))
+print("Disjoint:", a.isdisjoint({6, 7}))          # Disjoint: True
 
 # 14. clear() - Removes all elements
 fruits.clear()
-print("Clear:", fruits)
+print("Clear:", fruits)                           # Clear: set()
